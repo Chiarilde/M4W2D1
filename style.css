@@ -1,0 +1,60 @@
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+}
+.card {
+    box-shadow: 0 1px 3px 0 #0001;
+    padding: 1rem;
+    border-radius: 0.25rem;
+    background-color: rgba(250, 235, 215, 0.289);
+    width: fit-content;
+}
+img {
+    width: 200px;
+    height: 150px;
+    border-radius: 0.5rem;
+}
+.input-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80px;
+    margin: auto;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+#btn {
+    background-color: #ffdfb9;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 2px 2px 3px 0 #0001;
+    width: 100px;
+    cursor: pointer;
+    color: rgba(0, 0, 0, 0.805);
+    font-size: large;
+    height: 50px;
+}
+#btn:hover {
+    background-color: #ffedd8;
+}
+
+#search {
+    width: 250px;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 2px 2px 3px 0 #0001;
+    background-color: #fef9f3;
+    padding: 0.45rem;
+    height: 37px;
+}
+#search:focus {
+    outline: none;
+}
+#search:-webkit-autofill,
+#search:-webkit-autofill:hover,
+#search:-webkit-autofill:focus {
+    -webkit-box-shadow: 0 0 0px 1000px #fef9f3 inset;
+    box-shadow: 0 0 0px 1000px #fef9f3 inset;
+}
